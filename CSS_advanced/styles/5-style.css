@@ -16,13 +16,14 @@
 }
 
 html {
-  font-size: var(--font-size-medium);
+  font-size: 62.5%;
   scroll-behavior: smooth;
 }
 
 body {
   color: var(--text-color);
   font-family: var(--font-family-base);
+  font-size: var(--font-size-medium);
 }
 
 a {
