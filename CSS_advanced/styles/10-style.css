@@ -22,19 +22,21 @@
 }
 
 html {
-  font-size: var(--font-size-medium);
+  font-size: 62.5%;
   scroll-behavior: smooth;
 }
 
 body {
   color: var(--text-color);
   font-family: var(--font-family-base);
+  font-size: var(--font-size-medium);
   font-weight: var(--font-weight-regular);
   line-height: var(--line-height-base);
 }
 
 a {
   color: var(--text-color);
+  text-decoration: none;
 }
 
 .visually-hidden {
@@ -55,6 +57,5 @@ a {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-family-title);
-  font-size: var(--font-size-x-large);
   font-weight: var(--font-weight-bold);
 }
