@@ -1,0 +1,29 @@
+/* Choose your font-families */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #161616;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #161616;
+}
+
+.visually-hidden {
+  display: none;
+}
+
+.card-category {
+  color: #D73953;
+}
+
+.section-tagline {
+  color: #D73953;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
